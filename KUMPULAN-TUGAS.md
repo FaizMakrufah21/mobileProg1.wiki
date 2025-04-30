@@ -30,10 +30,12 @@
 
 > ## Tugas pertemuan 7
 
-### Mata Kuliah Form
+### form mata kuliah
+![image](https://github.com/user-attachments/assets/bed34288-b221-4b07-8398-c76b379b716e)
+Buat sebagaimana halnya yang telah dipelajari pada pertemuan ini, buat form mata kuliah dan tampilkan ke dalam detail mata kuliah, dimana untuk isian mata kuliah seperti berikut 
 
-### Mata Kuliah Detail
-
+![image](https://github.com/user-attachments/assets/349f60c8-9ce6-4864-b0f9-1d5cae5fc643)
+![image](https://github.com/user-attachments/assets/c30e3919-51d5-4f42-a500-738b0ad08d38)
 
 
 
