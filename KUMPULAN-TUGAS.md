@@ -9,13 +9,12 @@
 ![image](https://github.com/user-attachments/assets/d42e54e4-a7c3-472c-85b2-9aac5cd01fe5)
 
 
+
 ***
 # Pertemuan 6
 
-### Contoh Stateless
-
 ### Contoh Stateful
-
+![image](https://github.com/user-attachments/assets/2a206973-6b93-4e1f-aac0-29f2785260e2)
 
 
 
@@ -23,10 +22,11 @@
 # Pertemuan 7
 
 ### Membuat Form
-
 ### Memisahkan Widget Kedalam Fungsi-Fungsi
+![image](https://github.com/user-attachments/assets/9ac2696d-4b31-4185-a09d-5ccd2d74dd59)
 
 ### Mengambil Hasil Inputan dari Form dan Mengirim Ke Halaman Lain
+![image](https://github.com/user-attachments/assets/93bf4281-7f2a-4bd9-aabf-d9723d349919)
 
 > ## Tugas pertemuan 7
 
