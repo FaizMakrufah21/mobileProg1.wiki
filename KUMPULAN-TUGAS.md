@@ -13,8 +13,12 @@
 ***
 # Pertemuan 6
 
+### Contoh Stateless
+![image](https://github.com/user-attachments/assets/eab146c3-674d-4493-9bd5-887d897b37bd)
+
 ### Contoh Stateful
 ![image](https://github.com/user-attachments/assets/2a206973-6b93-4e1f-aac0-29f2785260e2)
+![image](https://github.com/user-attachments/assets/08d62824-1c6a-4604-8da4-e949e6c8f302)
 
 
 
